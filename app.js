@@ -1,1 +1,1 @@
-console.log('Test deployment v1');
+console.log('Version 2 - syntax fixed');
